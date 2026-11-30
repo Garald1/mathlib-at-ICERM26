@@ -11,11 +11,11 @@ public import Mathlib.Analysis.SpecialFunctions.Gamma.DigammaSeries
 public import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 public import Mathlib.MeasureTheory.Integral.Prod
 
-/-! # Classical inputs of the Mertens note: the digamma function (A1–A5)
+/-! # Classical inputs of the Mertens note: the digamma function (A1, A2, A5)
 
 The note is *Explicit bounds for the Mertens function under the Riemann hypothesis* (Claude,
-version of 27 November 2026). This file proves the statements A1–A5 of its classical inputs,
-copied verbatim; `ψ = Complex.digamma = Γ'/Γ`.
+version of 27 November 2026). This file proves the statements A1, A2 and A5 of its classical
+inputs, copied verbatim; `ψ = Complex.digamma = Γ'/Γ`.
 
 * `gaussIntegral : GaussIntegral` (A1): `ψ(z) = ∫_0^∞ (e^{-w}/w - e^{-zw}/(1 - e^{-w})) dw` for
   `Re z > 0`. The series `ψ(z) + γ = ∑_k (1/(k+1) - 1/(k+z))` (`Complex.hasSum_digamma`), summed
@@ -31,7 +31,7 @@ copied verbatim; `ψ = Complex.digamma = Γ'/Γ`.
 * `digammaReal : DigammaReal` (A5): by A1,
   `ψ(s₂) - ψ(s₁) = ∫_0^∞ (e^{-s₁w} - e^{-s₂w})/(1 - e^{-w}) dw` (`digamma_sub_digamma`).
 
-A3 and A4 are not done yet.
+A3 and A4 are in `Binet.lean`.
 
 The series for `ψ` is in `Mathlib/Analysis/SpecialFunctions/Gamma/DigammaSeries.lean`, a file of
 this branch that is not in Mathlib at IEANTN's pin; `WeilExplicitFormula/GoodHeights.lean`
